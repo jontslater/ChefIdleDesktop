@@ -1,0 +1,12 @@
+{
+  "name": "corner-kitchen",
+  "version": "0.1.0",
+  "description": "Corner Kitchen — an idle cooking Electron overlay",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^26.0.0"
+  }
+}

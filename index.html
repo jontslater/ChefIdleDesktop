@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Corner Kitchen</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data:;">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="bar">
+        <div id="coins">🍯 <span id="coin-count">0</span></div>
+        <div class="bar-controls">
+          <button id="transparency-toggle" title="Toggle transparency">👁️</button>
+          <button id="menu-toggle" title="Toggle menu">⚙️</button>
+        </div>
+      </div>
+
+      <div id="main">
+        <div id="chef-area">
+          <img id="chef-sprite" src="assets/chefSprite.png" alt="chef" />
+        </div>
+
+        <div id="info">
+          <div id="recipe-name">Idle Porridge</div>
+          <div id="progress-wrapper">
+            <div id="progress-bar"></div>
+          </div>
+          <div id="reward">Next reward: <span id="next-reward">+1</span> coins</div>
+        </div>
+      </div>
+
+      <div id="menu" class="hidden">
+        <h3>Kitchen</h3>
+        <div class="section">
+          <div>Upgrades</div>
+          <button class="upgrade-btn" data-upgrade="stove">Upgrade Stove (cost: <span data-cost="stove">50</span>)</button>
+        </div>
+
+        <div class="section">
+          <div>Recipes unlocked: <span id="recipes-count">1</span></div>
+        </div>
+
+        <div class="section">
+          <div>Outfits</div>
+          <div id="outfits-list"></div>
+        </div>
+
+        <div class="section">
+          <button id="reset-btn">Reset Save</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>
